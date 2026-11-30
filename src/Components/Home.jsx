@@ -1,6 +1,6 @@
 import React from 'react'
 import image from '../assets/a.png'
-import pdf from '../pdf/MERNSTACKRESUME.jpg'
+import pdf from '../pdf/ResumeP.pdf'
 import { useState, useRef, useEffect } from 'react'
 import Typed from 'typed.js'
 import AOS from 'aos'
