@@ -41,8 +41,8 @@ const Projects = () => {
                 />
                 <Projectsdata title="To-Do App" main="A simple ToDo App built with HTML, CSS, and JavaScript to manage daily tasks efficiently. Clean design and interactive features for adding, editing, and deleting tasks with ease. Deploy on Vercel."
                     image={ToDo}
-                    Source={"https://github.com/Ashishmehtataj/todoappusingjs"}
-                    Demo={"https://todoappusingjs.vercel.app/"}
+                    Source={"https://github.com/Ashishmehtataj/CRUD_WITH_FULL_AUTH"}
+                    Demo={"https://crud-with-full-auth.vercel.app/signin"}
                 />
             </div>
         </div>
