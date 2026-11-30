@@ -1,6 +1,6 @@
 import React from 'react'
 import image from '../assets/a.png'
-import pdf from '../pdf/Resume.pdf'
+import pdf from '../pdf/MERNSTACKRESUME.jpg'
 import { useState, useRef, useEffect } from 'react'
 import Typed from 'typed.js'
 import AOS from 'aos'
@@ -49,7 +49,7 @@ function Home() {
                 <div className='flex flex-row mr-6 md:mt-20 text-center'>
                     <a
                     href={pdf}
-                    download="MERNSTACKRESUME.pdf"
+                    download="MERNSTACKRESUME.jpg"
                     className="md:px-4 py-2 text-xl rounded-md md:ml-10 bg-blue-400 border border-yellow-500 text-black md:items-center hover:bg-yellow-500 hover:text-white transition-all duration-300"
                 >Download Resume</a>
                     <a
