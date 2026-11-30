@@ -25,7 +25,7 @@ function Home() {
         const options = {
             strings: ["I'm a Frontend Developer",
                 "I'm a Backend Developer",
-                "I'm a MERN Stack Developer",
+                "I'm a MERN/FULL Stack Developer",
                 "I build Full‑Stack Web Applications",
                 "I create Scalable & Modern Solutions",
                 "Feel free to contact me",
