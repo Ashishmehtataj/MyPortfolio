@@ -49,7 +49,7 @@ function Home() {
                 <div className='flex flex-row mr-6 md:mt-20 text-center'>
                     <a
                     href={pdf}
-                    download="UpdatedResume.pdf"
+                    download="MERNSTACKRESUME.pdf"
                     className="md:px-4 py-2 text-xl rounded-md md:ml-10 bg-blue-400 border border-yellow-500 text-black md:items-center hover:bg-yellow-500 hover:text-white transition-all duration-300"
                 >Download Resume</a>
                     <a
